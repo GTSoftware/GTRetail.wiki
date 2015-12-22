@@ -1,3 +1,5 @@
 Bienvenidos a la wiki de GTRetail!
 
 GTRetail es un software de código abierto que ayuda en la gestión diaria de operaciones de las PyMEs de reventa de mercaderías y servicios.
+
+Lamentablemente no hay demasiado tiempo para dedicarle a la wiki...
